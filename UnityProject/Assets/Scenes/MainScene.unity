@@ -5775,7 +5775,7 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.62, y: 1.15}
+  m_Size: {x: 0.5, y: 0.88}
   m_Direction: 0
 --- !u!50 &1214583363
 Rigidbody2D:
@@ -6633,6 +6633,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fdd4828e5e89d3946a10c07f90fb8bd0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  victoryGroupName: Coin
 --- !u!114 &1730139829
 MonoBehaviour:
   m_ObjectHideFlags: 0
