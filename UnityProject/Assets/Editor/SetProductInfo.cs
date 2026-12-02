@@ -8,7 +8,7 @@ public static class SetProductInfo
     {
         PlayerSettings.productName = "Knight and Slimes";
         PlayerSettings.companyName = "DemoonkingSSS";
-        PlayerSettings.bundleVersion = "0.1.0";
+        PlayerSettings.bundleVersion = "0.1.1";
 
         // 允许玩家调整分辨率，窗口化启动（避免全屏卡住的时候没法切出来）
         PlayerSettings.defaultScreenWidth = 1280;
